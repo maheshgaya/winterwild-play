@@ -3871,7 +3871,7 @@ ${a}${$D}`).replace("#include <lights_fragment_end>",Kp).replace("#include <colo
       float grown = smoothstep(1.1, 1.2, q) * smoothstep(mix(400., 500., smoothstep(1.5, 2.1, q)), mix(380., 470., smoothstep(1.5, 2.1, q)), D.y);
       grown = max(grown, smoothstep(.95, 1.1, q) * smoothstep(350., 330., D.y));
       ${VD[S0(e.id,e.cast,e.style).hair]??""}
-      ${S0(e.id,e.cast,e.style).hair==="bob"?"":"grown *= max(smoothstep(0., .006, ear), step(abs(P.x), .15));
+      ${S0(e.id,e.cast,e.style).hair==="bob"?"":"grown *= max(smoothstep(0., .006, ear), step(abs(P.x), .15));"}
       float strand = soft(vec2(q * 90., P.y * 9.)) * .6 + soft(vec2(q * 260., P.y * 14.)) * .4;
       c = mix(c, ${ze(re(e.hair,.8))} * mix(.45, 1.05, strand), grown);
     }`;function XD(e,t){const n=new Ot(e.skin),i=Math.min(1,(n.r+n.g+n.b)/1.3),s=ze(re(e.skin).multiply(new Ot(1.25,.82,.78)).lerp(re("#ee957c"),i)),o=S0(e.id,e.cast,e.style),[a,r,l,,c]=o.eye,[h,f]=o.mouth,[u,d,p,m,v]=o.brow,g=y=>y.toFixed(1),M=e.id==="miles";return _i(t,`if (P.z < .02 && P.y > 1.49) {
