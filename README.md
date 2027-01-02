@@ -30,8 +30,8 @@ and snowboarders, from sunny glades to severe storms.
 - **Tricks:** spins, flips, grabs and rail slides
 - **Slalom races, snowflake hunts and capture the flag**
 - **Two players** on a split screen (computers and tablets)
-- **Free roam** (experimental, on computers): two mountains and three villages. Take the lifts, drive a snowmobile and
-  cross Wolf Pass to Mount Aurora
+- **Free roam** (experimental, on computers): four resorts and seven villages. Take the lifts and the train, drive a
+  snowmobile, and collect pins and souvenirs
 
 ![The village at sunset, with people round a fire](art/roam.webp)
 
